@@ -2360,7 +2360,7 @@ Refer to the users do not use APP, but only use keypad and keyfob to operate sys
     <tr>
       <td>Delete Device</td>
       <td>√</td>
-      <td>×</td>
+      <td>√</td>
       <td>×</td>
       <td>×</td>
     </tr>
@@ -2424,6 +2424,13 @@ Refer to the users do not use APP, but only use keypad and keyfob to operate sys
       <td>Add/Del Local User</td>
       <td>√</td>
       <td>√</td>
+      <td>×</td>
+      <td>×</td>
+    </tr>
+    <tr>
+      <td>Permission Transfer</td>
+      <td>√</td>
+      <td>x</td>
       <td>×</td>
       <td>×</td>
     </tr>
