@@ -39,5 +39,6 @@ export default function Home() {
   //     </main>
   //   </Layout>
   // );
-  return <Redirect to="/getting-started" />;
+  const {i18n} = useDocusaurusContext();
+  return <Redirect to={i18n.currentLocale === 'tr' ? '/tr/getting-started' : '/getting-started'} />;
 }

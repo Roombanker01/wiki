@@ -1,0 +1,114 @@
+{
+  "link.title.Navigation": {
+    "message": "Gezinme",
+    "description": "The title of the footer links column with title=Navigation in the footer"
+  },
+  "link.title.Devices": {
+    "message": "Cihazlar",
+    "description": "The title of the footer links column with title=Devices in the footer"
+  },
+  "link.title.Company": {
+    "message": "Şirket",
+    "description": "The title of the footer links column with title=Company in the footer"
+  },
+  "link.item.label.User Manual": {
+    "message": "Kullanım Kılavuzu",
+    "description": "The label of footer link with label=User Manual linking to /user-manual"
+  },
+  "link.item.label.Specification": {
+    "message": "Teknik Özellikler",
+    "description": "The label of footer link with label=Specification linking to /specification-list"
+  },
+  "link.item.label.Quick Start Guide": {
+    "message": "Hızlı Başlangıç Kılavuzu",
+    "description": "The label of footer link with label=Quick Start Guide linking to /quick-start-guide-list"
+  },
+  "link.item.label.Home Security Hub (Pico)": {
+    "message": "Ev Güvenlik Hub (Pico)",
+    "description": "The label of footer link with label=Home Security Hub (Pico) linking to /hub/home-security-hub-pico/specification"
+  },
+  "link.item.label.Home Security Hub (Station)": {
+    "message": "Ev Güvenlik Hub (Station)",
+    "description": "The label of footer link with label=Home Security Hub (Station) linking to /hub/home-security-hub-station/specification"
+  },
+  "link.item.label.Motion Sensor": {
+    "message": "Hareket Sensörü",
+    "description": "The label of footer link with label=Motion Sensor linking to /motion-sensor/pir-sensor/specification"
+  },
+  "link.item.label.Door Sensor": {
+    "message": "Kapı Sensörü",
+    "description": "The label of footer link with label=Door Sensor linking to /door-sensor/door-magnetic-sensor/specification"
+  },
+  "link.item.label.Panic Button": {
+    "message": "Panik Butonu",
+    "description": "The label of footer link with label=Panic Button linking to /panic-button/panic-button/specification"
+  },
+  "link.item.label.Smoke Sensor": {
+    "message": "Duman Dedektörü",
+    "description": "The label of footer link with label=Smoke Sensor linking to /environmental-monitoring-sensor/smoke-sensor/specification"
+  },
+  "link.item.label.Temperature Humidity Monitor": {
+    "message": "Sıcaklık ve Nem Sensörü",
+    "description": "The label of footer link with label=Temperature Humidity Monitor linking to /environmental-monitoring-sensor/temperature-humidity-monitor/specification"
+  },
+  "link.item.label.Water Leak Detector": {
+    "message": "Su Kaçağı Dedektörü",
+    "description": "The label of footer link with label=Water Leak Detector linking to /environmental-monitoring-sensor/water-leak-detector/specification"
+  },
+  "link.item.label.Indoor Siren": {
+    "message": "İç Mekan Sireni",
+    "description": "The label of footer link with label=Indoor Siren linking to /alarm-siren/indoor-siren/specification"
+  },
+  "link.item.label.Outdoor Siren": {
+    "message": "Dış Mekan Sireni",
+    "description": "The label of footer link with label=Outdoor Siren linking to /alarm-siren/outdoor-siren/specification"
+  },
+  "link.item.label.Smart Thermostat": {
+    "message": "Akıllı Termostat",
+    "description": "The label of footer link with label=Smart Thermostat linking to /automation-device/smart-thermostat/specification"
+  },
+  "link.item.label.Wall Switch": {
+    "message": "Duvar Anahtarı",
+    "description": "The label of footer link with label=Wall Switch linking to /automation-device/wall-switch/specification"
+  },
+  "link.item.label.Smart Plug (EU)": {
+    "message": "Akıllı Priz (EU)",
+    "description": "The label of footer link with label=Smart Plug (EU) linking to /automation-device/smart-plug-eu/specification"
+  },
+  "link.item.label.Smart Plug (US)": {
+    "message": "Akıllı Priz (US)",
+    "description": "The label of footer link with label=Smart Plug (US) linking to /automation-device/smart-plug-us/specification"
+  },
+  "link.item.label.Keypad": {
+    "message": "Tuş Takımı",
+    "description": "The label of footer link with label=Keypad linking to /control-device/keypad/specification"
+  },
+  "link.item.label.Keyfob": {
+    "message": "Anahtarlık Kumandası",
+    "description": "The label of footer link with label=Keyfob linking to /control-device/keyfob/specification"
+  },
+  "link.item.label.Relay": {
+    "message": "Akıllı Röle",
+    "description": "The label of footer link with label=Relay linking to /automation-device/relay/specification"
+  },
+  "link.item.label.Roombanker Website": {
+    "message": "Roombanker Web Sitesi",
+    "description": "The label of footer link with label=Roombanker Website linking to https://www.roombanker.com/"
+  },
+  "link.item.label.Roombanker Solutions": {
+    "message": "Roombanker Çözümleri",
+    "description": "The label of footer link with label=Roombanker Solutions linking to https://www.roombanker.com/solution/"
+  },
+  "link.item.label.Company Intro": {
+    "message": "Şirket Tanıtımı",
+    "description": "The label of footer link with label=Company Intro linking to https://www.roombanker.com/about-us/"
+  },
+  "link.item.label.Company News": {
+    "message": "Şirket Haberleri",
+    "description": "The label of footer link with label=Company News linking to https://www.roombanker.com/news/"
+  },
+  "copyright": {
+    "message": "Telif hakkı © 2026 Roombanker.",
+    "description": "The footer copyright"
+  }
+}

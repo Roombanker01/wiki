@@ -1,0 +1,170 @@
+{
+  "version.label": {
+    "message": "Sonraki",
+    "description": "The label for version current"
+  },
+  "sidebar.tutorialSidebar.category.Hub": {
+    "message": "Hub",
+    "description": "The label for category Hub in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Home Security Hub (R2)": {
+    "message": "Ev Güvenlik Hub (R2)",
+    "description": "The label for category Home Security Hub (R2) in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Home Security Hub (R2 PRO)": {
+    "message": "Ev Güvenlik Hub (R2 PRO)",
+    "description": "The label for category Home Security Hub (R2 PRO) in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Home Security Repeater": {
+    "message": "Kablosuz Tekrarlayıcı",
+    "description": "The label for category Home Security Repeater in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Video Alarm Device": {
+    "message": "Görüntülü Alarm Cihazı",
+    "description": "The label for category Video Alarm Device in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Indoor IPC": {
+    "message": "İç Mekan IP Kamera",
+    "description": "The label for category Indoor IPC in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Outdoor IPC": {
+    "message": "Dış Mekan IP Kamera",
+    "description": "The label for category Outdoor IPC in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Motion Sensor": {
+    "message": "Hareket Sensörü",
+    "description": "The label for category Motion Sensor in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Outdoor PIR Sensor(IR+MW)": {
+    "message": "Dış Mekan PIR Sensörü (IR+MW)",
+    "description": "The label for category Outdoor PIR Sensor(IR+MW) in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.PIR Sensor": {
+    "message": "PIR Sensörü",
+    "description": "The label for category PIR Sensor in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Door Sensor": {
+    "message": "Kapı Sensörü",
+    "description": "The label for category Door Sensor in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Door Window Sensor": {
+    "message": "Kapı ve Pencere Sensörü",
+    "description": "The label for category Door Window Sensor in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Door Window Sensor G2": {
+    "message": "Kapı ve Pencere Sensörü G2",
+    "description": "The label for category Door Window Sensor G2 in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Panic Button": {
+    "message": "Panik Butonu",
+    "description": "The label for category Panic Button in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Environmental Monitoring Sensor": {
+    "message": "Çevresel İzleme Sensörü",
+    "description": "The label for category Environmental Monitoring Sensor in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Temperature Humidity Monitor": {
+    "message": "Sıcaklık ve Nem Sensörü",
+    "description": "The label for category Temperature Humidity Monitor in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Water Leak Detector": {
+    "message": "Su Kaçağı Dedektörü",
+    "description": "The label for category Water Leak Detector in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Smoke Detector": {
+    "message": "Duman Dedektörü",
+    "description": "The label for category Smoke Detector in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Alarm Siren": {
+    "message": "Alarm Sireni",
+    "description": "The label for category Alarm Siren in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Indoor Siren": {
+    "message": "İç Mekan Sireni",
+    "description": "The label for category Indoor Siren in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Outdoor Siren": {
+    "message": "Dış Mekan Sireni",
+    "description": "The label for category Outdoor Siren in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Control Device": {
+    "message": "Kontrol Cihazı",
+    "description": "The label for category Control Device in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Keypad": {
+    "message": "Tuş Takımı",
+    "description": "The label for category Keypad in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Keyfob": {
+    "message": "Anahtarlık Kumandası",
+    "description": "The label for category Keyfob in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Automation Device": {
+    "message": "Otomasyon Cihazı",
+    "description": "The label for category Automation Device in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Relay": {
+    "message": "Akıllı Röle",
+    "description": "The label for category Relay in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Wall Switch": {
+    "message": "Duvar Anahtarı",
+    "description": "The label for category Wall Switch in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Smart Plug EU": {
+    "message": "Akıllı Priz (EU)",
+    "description": "The label for category Smart Plug EU in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Smart Plug US": {
+    "message": "Akıllı Priz (US)",
+    "description": "The label for category Smart Plug US in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Smart Plug UK": {
+    "message": "Akıllı Priz (UK)",
+    "description": "The label for category Smart Plug UK in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Integration": {
+    "message": "Entegrasyon",
+    "description": "The label for category Integration in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Wireless Transmitter": {
+    "message": "Kablosuz Verici",
+    "description": "The label for category Wireless Transmitter in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Chip": {
+    "message": "Çip",
+    "description": "The label for category Chip in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.RBF Chip": {
+    "message": "RBF Çipi",
+    "description": "The label for category RBF Chip in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.RBF Protocol": {
+    "message": "RBF Protokolü",
+    "description": "The label for category RBF Protocol in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.doc.Getting Started": {
+    "message": "Başlangıç",
+    "description": "The label for the doc item Getting Started in sidebar tutorialSidebar, linking to the doc getting-started"
+  },
+  "sidebar.tutorialSidebar.doc.User Manual": {
+    "message": "Kullanım Kılavuzu",
+    "description": "The label for the doc item User Manual in sidebar tutorialSidebar, linking to the doc user-manual"
+  },
+  "sidebar.tutorialSidebar.doc.Specification": {
+    "message": "Teknik Özellikler",
+    "description": "The label for the doc item Specification in sidebar tutorialSidebar, linking to the doc Chip/Specification"
+  },
+  "sidebar.tutorialSidebar.doc.Quick Start Guide": {
+    "message": "Hızlı Başlangıç Kılavuzu",
+    "description": "The label for the doc item Quick Start Guide in sidebar tutorialSidebar, linking to the doc integration/wireless-transmitter/quick-start-guide"
+  },
+  "sidebar.tutorialSidebar.doc.Introduction": {
+    "message": "Giriş",
+    "description": "The label for the doc item Introduction in sidebar tutorialSidebar, linking to the doc Chip/Introduction"
+  },
+  "sidebar.tutorialSidebar.doc.RBF Protocol": {
+    "message": "RBF Protokolü",
+    "description": "The label for the doc item RBF Protocol in sidebar tutorialSidebar, linking to the doc RBF-Protocol/RBF-Protocol"
+  }
+}

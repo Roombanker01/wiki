@@ -29,7 +29,13 @@ const config = {
   // to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales: ['en', 'tr'],
+    localeConfigs: {
+      tr: {
+        label: 'Türkçe',
+        htmlLang: 'tr-TR',
+      },
+    },
   },
 
   presets: [
@@ -117,6 +123,10 @@ const config = {
             position: 'right',
             className: 'header-github-link',
             'aria-label': 'GitHub repository',
+          },
+          {
+            type: 'localeDropdown',
+            position: 'right',
           },
         ],
       },
@@ -236,7 +246,7 @@ const config = {
               },
               {
                 label: 'Company Intro',
-                href: 'https://www.roombanker.com/about-us/',
+                href: process.env.DOCUSAURUS_CURRENT_LOCALE === 'tr' ? 'https://www.roombanker.com/about-roombanker/' : 'https://www.roombanker.com/about-us/',
               },
               {
                 label: 'Company News',
@@ -257,7 +267,7 @@ const config = {
         indexName: 'roombanker',
         contextualSearch: false,
         searchParameters: {},
-        searchPagePath: 'search',
+        searchPagePath: false,
       },
       docs: {
         sidebar: {
@@ -268,4 +278,14 @@ const config = {
     }),
 };
 
+const trMarket = require('./market-config/tr.json');
+config.customFields = {trMarket};
+if (process.env.DOCUSAURUS_CURRENT_LOCALE === 'tr') {
+  const docs = config.presets[0][1].docs;
+  docs.sidebarPath = require.resolve('./market-config/sidebar.js');
+  docs.exclude = trMarket.hiddenProducts.map(id => '**/'+id+'/**');
+  for (const group of config.themeConfig.footer.links) {
+    group.items = group.items.filter(link => !trMarket.hiddenProducts.some(id => link.to?.includes('/'+id+'/')));
+  }
+}
 module.exports = config;
