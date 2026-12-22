@@ -1,0 +1,26 @@
+{
+  "logo.alt": {
+    "message": "Roombanker",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.User Manual": {
+    "message": "Kullanım Kılavuzu",
+    "description": "Navbar item with label User Manual"
+  },
+  "item.label.Specification": {
+    "message": "Teknik Özellikler",
+    "description": "Navbar item with label Specification"
+  },
+  "item.label.Quick Start Guide": {
+    "message": "Hızlı Başlangıç Kılavuzu",
+    "description": "Navbar item with label Quick Start Guide"
+  },
+  "item.label.Contact Us": {
+    "message": "Bize Ulaşın",
+    "description": "Navbar item with label Contact Us"
+  },
+  "item.label.Shop 👜": {
+    "message": "Mağaza 👜",
+    "description": "Navbar item with label Shop 👜"
+  }
+}
