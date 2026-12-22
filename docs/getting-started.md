@@ -11,7 +11,7 @@ tags:
 # Roombanker Wiki Center  
 Welcome to our Wiki Center — a comprehensive resource hub designed to enhance your experience with Roombanker security solutions. At [Roombanker](https://www.roombanker.com/), our commitment to security extends beyond the devices we create. We understand the importance of providing not just innovative products but also empowering our users with the knowledge to utilize them effectively.  
 <div style={{textAlign:'center'}}>
-    <img src="https://www.roombanker.com/wp-content/uploads/2023/11/roombanker-wiki-center.jpg" alt="Roombanker Wiki Center" />
+    <img src="https://www.roombanker.com/wp-content/uploads/2026/12/roombanker-wiki-tr-img-122-f8f3a3ec6643.png" alt="Roombanker Wiki Center" />
 </div>
 
 
